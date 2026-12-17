@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raycast Home Assistant</title>
+</head>
+<body>
+<h1>Raycast Home Assistant</h1>
+
+<p>Raycast Home Assistant is a personal, single-user tool that lets its developer control smart-home devices from a Mac by typing short text commands in Raycast.</p>
+
+<h2>What it does</h2>
+<p>A small local script sends a text command (for example, "turn off the bedroom light") to the Google Assistant API on behalf of the developer's own Google account. Google Assistant then runs the command on the smart-home devices linked to that account in Google Home.</p>
+
+<h2>How it works</h2>
+<ul>
+  <li>The app uses Google OAuth to obtain permission from the account owner, with the scope <code>https://www.googleapis.com/auth/assistant-sdk-prototype</code>.</li>
+  <li>It runs only on the developer's own computer. There is no server, no public service and no other users.</li>
+  <li>It does not read emails, files, contacts or any other data from the Google account.</li>
+</ul>
+
+<h2>Privacy</h2>
+<p>Read the <a href="privacy.html">Privacy Policy</a> for details on how data is handled.</p>
+</body>
+</html>
